@@ -1,0 +1,12 @@
+.navbar {
+  background-color: #239ba7;
+}
+.bayar {
+  background-color: #239ba7;
+  border-color: #239ba7;
+}
+
+.list-group-item.active {
+  background-color: #239ba7 !important;
+  border-color: #239ba7 !important;
+}
